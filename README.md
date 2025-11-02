@@ -20,6 +20,9 @@ If you disable slash required in preferences you can drop the leading / from the
 To see the KMOSC CLI help type the following in to your terminal or shell/Applications/KMOSC.app/Contents/MacOS/KMOSC send -h
 Example Message: /Applications/KMOSC.app/Contents/MacOS/KMOSC send localhost 5555 "/application/current" string vscode
 
+## Quick help video
+[![KMOSC Quick help video](https://img.youtube.com/vi/0aQiwM9_FUk/0.jpg)](https://www.youtube.com/watch?v=0aQiwM9_FUk)
+
 ## For developers
 
 ### Install
